@@ -1,0 +1,97 @@
+<!-- index.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Studio</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="hero">
+    <h1 class="title">Welcome to My Creative Studio</h1>
+    <p class="subtitle">Design • Development • Motion</p>
+  </header>
+
+  <section class="section">
+    <h2>About</h2>
+    <p>We create modern digital experiences with clean design and smooth animations.</p>
+  </section>
+
+  <section class="section dark">
+    <h2>Our Work</h2>
+    <div class="cards">
+      <div class="card">Project 1</div>
+      <div class="card">Project 2</div>
+      <div class="card">Project 3</div>
+    </div>
+  </section>
+
+  <footer class="footer">© 2025 My Studio</footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
+<!-- style.css -->
+/* Basic minimalist style inspired by blabla-studio */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f5f5f5;
+  color: #222;
+}
+.hero {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background: #000;
+  color: white;
+}
+.title {
+  font-size: 3rem;
+  margin: 0;
+}
+.subtitle {
+  opacity: 0.7;
+}
+.section {
+  padding: 60px;
+  text-align: center;
+}
+.dark {
+  background: #111;
+  color: white;
+}
+.cards {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  margin-top: 30px;
+}
+.card {
+  background: white;
+  color: black;
+  padding: 20px;
+  width: 150px;
+  border-radius: 10px;
+  font-weight: bold;
+}
+.footer {
+  padding: 20px;
+  text-align: center;
+  background: #000;
+  color: white;
+}
+
+<!-- script.js -->
+// Simple animation
+window.onload = () => {
+  document.querySelector('.title').style.opacity = 0;
+  setTimeout(() => {
+    document.querySelector('.title').style.transition = '1.5s';
+    document.querySelector('.title').style.opacity = 1;
+  }, 300);
+};
